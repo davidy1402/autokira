@@ -22,3 +22,10 @@ The search catalogue is derived from Malaysian Road Transport Department (JPJ) c
    - When a user searches for an unpreset vehicle found in JPJ registrations (including petrol, hybrid, and diesel models), they can choose an existing reference vehicle as an approximation.
    - The selected basis is explicitly marked on input and result screens (e.g. `Perodua Kancil (estimate: Perodua Viva 1.0)`) to prevent misleading users into believing the numbers are exact manufacturer claims.
    - Diesel vehicles (e.g. Toyota Hilux, Isuzu D-Max, Ford Ranger, Mitsubishi Triton) now support the estimation flow using verified diesel reference presets and automatically assign Euro 5 Diesel pricing (RM 2.95/L).
+
+## Weekly Fuel Prices
+
+- `npm run data:fuel` (`scripts/updateFuelPrice.mjs`) pulls the latest weekly pump prices from data.gov.my (`fuelprice` dataset) into `src/data/fuelPrice.json`: RON95, BUDI95 subsidised RON95, RON97 and diesel, with the date they took effect.
+- The deploy workflow runs it on every build and rebuilds every Thursday morning (MYT), after the Wednesday price announcement. If the API is down or returns odd values, the previous snapshot is kept and the deploy continues.
+- The calculator defaults to the BUDI95 price (eligible Malaysians). Buyers can switch to the unsubsidised price or type their own in Driving habits. Every fuel figure shows its source and update date.
+- The mobile app bundles the snapshot at build time, so it only picks up new prices with a new app build.

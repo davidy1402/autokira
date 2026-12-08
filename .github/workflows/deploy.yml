@@ -5,7 +5,10 @@ on:
     branches: [master, main]
   workflow_dispatch:
   schedule:
+    # Monthly JPJ refresh (12th) and a weekly rebuild every Thursday 10:17 MYT,
+    # after the government publishes the new weekly fuel prices (Wednesday evening).
     - cron: '37 20 12 * *'
+    - cron: '17 2 * * 4'
 
 permissions:
   contents: read
@@ -37,6 +40,9 @@ jobs:
 
       - name: Refresh JPJ model catalogue
         run: python3 scripts/updateVehicleCatalog.py
+
+      - name: Refresh weekly fuel prices
+        run: node scripts/updateFuelPrice.mjs
 
       - name: Build
         run: npm run build

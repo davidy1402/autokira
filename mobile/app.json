@@ -1,0 +1,28 @@
+{
+  "expo": {
+    "name": "AutoKira",
+    "slug": "autokira",
+    "scheme": "autokira",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "automatic",
+    "ios": {
+      "bundleIdentifier": "com.autokira.app",
+      "supportsTablet": true
+    },
+    "android": {
+      "package": "com.autokira.app",
+      "adaptiveIcon": {
+        "backgroundColor": "#0f4434",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    }
+  }
+}

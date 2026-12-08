@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024"><defs>
+ <linearGradient id="bgD" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#14533f"/><stop offset="1" stop-color="#0a2f24"/></linearGradient>
+ <linearGradient id="bgLime" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d6fa5c"/><stop offset="1" stop-color="#b4e82a"/></linearGradient>
+ <linearGradient id="gl" gradientUnits="userSpaceOnUse" x1="0" y1="260" x2="0" y2="770"><stop offset="0" stop-color="#e2ff7a"/><stop offset="1" stop-color="#b6ec22"/></linearGradient>
+</defs><rect width="1024" height="1024" fill="url(#bgD)"/><g transform="translate(512 512) skewX(-9) translate(-512 -512)" fill="none" stroke="url(#gl)" stroke-width="150" stroke-linecap="round" stroke-linejoin="round"><path d="M372 300 V724"/><path d="M440 540 L668 306"/><path d="M530 476 L684 718"/></g></svg>

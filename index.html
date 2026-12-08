@@ -2,6 +2,7 @@
 <html lang="en" class="light">
   <head>
     <meta charset="UTF-8" />
+    <meta name="color-scheme" content="light dark" />
     <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
     <link rel="icon" type="image/png" sizes="32x32" href="./favicon-32x32.png" />
     <link rel="icon" type="image/png" sizes="16x16" href="./favicon-16x16.png" />
@@ -11,19 +12,12 @@
     <meta name="apple-mobile-web-app-status-bar-style" content="default" />
     <meta name="apple-mobile-web-app-title" content="AutoKira" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <meta name="theme-color" content="#F6F4EF" />
-    <title>AutoKira | Malaysia driving costs</title>
-    <meta name="description" content="AutoKira: Compare electric and petrol driving costs for your life in Malaysia" />
-    <meta property="og:type" content="website" />
-    <meta property="og:site_name" content="AutoKira" />
-    <meta property="og:title" content="AutoKira | Malaysia EV & petrol cost calculator" />
-    <meta property="og:description" content="Compare EV and petrol driving costs using your own Malaysian driving and charging assumptions." />
-    <meta property="og:url" content="https://davidy1402.github.io/autokira/" />
-    <meta property="og:image" content="https://davidy1402.github.io/autokira/pwa-512x512.png" />
-    <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="AutoKira | Malaysia EV & petrol cost calculator" />
-    <meta name="twitter:description" content="Compare EV and petrol driving costs using your own Malaysian driving and charging assumptions." />
-    <meta name="twitter:image" content="https://davidy1402.github.io/autokira/pwa-512x512.png" />
+    <meta name="theme-color" content="#f4f6f1" />
+    <title>AutoKira | Car Ownership Cost Calculator</title>
+    <meta name="description" content="Pick a car, see the real monthly cost, and know what to ask at the dealership in Malaysia." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
     <script>
       try {
         var t = localStorage.getItem('theme');
@@ -37,7 +31,7 @@
       } catch (e) {}
     </script>
   </head>
-  <body class="bg-background-default text-text-primary antialiased min-h-[100dvh]">
+  <body class="bg-[var(--bg-canvas)] text-[var(--text-primary)] antialiased min-h-[100dvh]">
     <div id="root"></div>
     <script type="module" src="/src/main.tsx"></script>
   </body>
